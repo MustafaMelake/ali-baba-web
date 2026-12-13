@@ -86,7 +86,7 @@ export default function BranchSelector({
           </h2>
           <p className="mt-4 text-lg text-stone-500 max-w-xl font-sans mx-auto">
             Two distinct experiences, one signature quality. Discover our pastry
-            boutique in Menouf and our relaxing café lounge in Beba.
+            boutique in Menouf and our relaxing café lounge, Beba Café, in El Sadat.
           </p>
         </motion.div>
 

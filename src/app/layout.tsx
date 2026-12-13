@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     "Gourmet Sweets",
   ],
   authors: [{ name: "Mustafa Melake" }],
+  // Demo build: sample orders and reviews, so keep it out of search engines.
+  robots: { index: false, follow: false },
   openGraph: {
     title: "Ali Baba | Luxury Sweets",
     description:

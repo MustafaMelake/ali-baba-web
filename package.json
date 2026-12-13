@@ -12,7 +12,10 @@
     "test:watch": "vitest watch",
     "test:coverage": "vitest run --coverage",
     "verify": "npm run typecheck && npm run lint && npm run test",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "dev:demo": "node --env-file=.env.demo node_modules/next/dist/bin/next dev",
+    "seed:demo": "node --env-file=.env.demo scripts/seed-demo-analytics.mjs",
+    "seed:live": "node --env-file=.env scripts/seed-demo-analytics.mjs --allow-prod"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1161.0",

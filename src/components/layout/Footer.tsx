@@ -169,6 +169,7 @@ export default async function Footer() {
         <div className="py-7 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-sans text-xs text-white/25 tracking-wide">
             © {storeDayParts(new Date()).year} Ali Baba. All rights reserved.
+            <span className="ms-2 text-white/40">· Demo preview: orders and reviews are sample data.</span>
           </p>
 
           {/* Developer credit — as quiet as the copyright; brightens on hover. */}
